@@ -1,0 +1,11 @@
+{
+  "name": "peru-predio-check",
+  "displayName": "Peru Predio Check",
+  "description": "Zero-PII Peruvian property due-diligence skill pack (SUNARP + COFOPRI) with stdlib coordinate sanitizer and anti-CAPTCHA guardrails.",
+  "version": "0.2.0",
+  "suggestedPrompts": [
+    "Convert DMS coordinates safely for SUNARP BGR without leading zeros",
+    "Plan a bounded ArcGIS radius query and dossier template for a Peruvian lot",
+    "Check whether a point overlaps a communal matrix and urban habilitación"
+  ]
+}

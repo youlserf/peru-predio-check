@@ -1,0 +1,7 @@
+{
+  "name": "peru-predio-check",
+  "version": "0.2.0",
+  "description": "Zero-PII GovTech skill pack for referential Peruvian property due diligence (SUNARP BGR, Conoce Aqui, Consulta de Propiedad, COFOPRI). Ships sunarp-property-lookup.",
+  "license": "MIT",
+  "keywords": ["peru", "sunarp", "cofopri", "govtech", "real-estate", "gis", "arcgis", "agent-skill"]
+}

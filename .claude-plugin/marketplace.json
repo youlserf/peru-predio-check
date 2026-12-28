@@ -1,0 +1,13 @@
+{
+  "name": "peru-predio-check",
+  "owner": {
+    "name": "youlserf"
+  },
+  "plugins": [
+    {
+      "name": "peru-predio-check",
+      "source": "./",
+      "description": "Zero-PII Peruvian property due-diligence skill pack for SUNARP and COFOPRI (ships sunarp-property-lookup)."
+    }
+  ]
+}
